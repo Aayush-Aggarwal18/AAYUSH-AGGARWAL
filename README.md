@@ -32,6 +32,6 @@ Git workflows, API interaction, and Markdown documentation
 
 ## Connect With Me
 
-- LinkedIn : [Your LinkedIn Profile URL]
+- LinkedIn : [www.linkedin.com/in/aayush-aggarwal-447847432]
 
-- Email : [Your college email address]
+- Email : [2601410068@krmu.edu.in]
